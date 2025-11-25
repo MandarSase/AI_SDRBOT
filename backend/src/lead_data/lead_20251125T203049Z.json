@@ -1,0 +1,15 @@
+{
+  "lead": {
+    "name": "Mandar",
+    "company": "Raj Travels",
+    "email": "mandar.gmail.com",
+    "role": "manager",
+    "use_case": "travel and tourist purposes, comfort and budget friendly travel",
+    "team_size": "10",
+    "timeline": "within a month"
+  },
+  "meta": {
+    "captured_at": "2025-11-25T20:30:49.795610Z",
+    "company_represented": "Kia Motors India"
+  }
+}
